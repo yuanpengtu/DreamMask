@@ -1,5 +1,17 @@
 # DreamMask: Boosting Open-vocabulary Panoptic Segmentation with Synthetic Data
 
+<p align="center">
+  <a href="https://arxiv.org/abs/2501.02048"><img src="https://img.shields.io/badge/arXiv-2501.02048-b31b1b" alt="arXiv"></a>
+  <a href="https://yuanpengtu.github.io/dreammask/"><img src="https://img.shields.io/badge/Project_Page-DreamMask-blue" alt="Project Page"></a>
+  <img src="https://img.shields.io/badge/SIGGRAPH-2025-c0392b" alt="SIGGRAPH 2025">
+</p>
+
+**Yuanpeng Tu, Xi Chen, Ser-Nam Lim, Hengshuang Zhao**
+
+## Updates
+* [2026.12.17] 🔥 The project page has moved to https://yuanpengtu.github.io/dreammask/.
+* [2025.3] 🔥 DreamMask is accepted by **ACM SIGGRAPH 2025**.
+
 This repository contains the code for **DreamMask**, an imagination-aided training framework that improves open-vocabulary segmentation by combining:
 
 - **NSS** – *Novel Sample Synthesis* using LLM + layout generation + layout-to-image diffusion.
@@ -123,14 +135,14 @@ Please check `IAT/README.md` for the exact commands, configuration keys (e.g. `M
 
 ## 6. Citation
 
-If you find this project useful in your research, please consider citing our work (placeholder BibTeX):
+If you find this project useful in your research, please consider citing our work:
 
 ```bibtex
-@misc{tu2025dreammaskboostingopenvocabularypanoptic,
-      title={DreamMask: Boosting Open-vocabulary Panoptic Segmentation with Synthetic Data}, 
-      author={Yuanpeng Tu and Xi Chen and Ser-Nam Lim and Hengshuang Zhao},
-      year={2025},
-      eprint={2501.02048},
+@inproceedings{tu2025dreammask,
+      title={DreamMask: Boosting Open-vocabulary Panoptic Segmentation with Synthetic Data},
+      author={Tu, Yuanpeng and Chen, Xi and Lim, Ser-Nam and Zhao, Hengshuang},
+      booktitle={ACM SIGGRAPH Conference Papers},
+      year={2025}
 }
 ```
 
